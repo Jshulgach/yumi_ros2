@@ -4,6 +4,7 @@ Complete MoveIt2 configuration for the ABB YuMi IRB 14000 dual-arm collaborative
 
 ![ROS2 Jazzy](https://img.shields.io/badge/ROS2-Jazzy-blue)
 ![License](https://img.shields.io/badge/License-BSD--3--Clause-green)
+![Platform](https://img.shields.io/badge/Platform-Ubuntu%2024.04-orange)
 
 ## Overview
 
